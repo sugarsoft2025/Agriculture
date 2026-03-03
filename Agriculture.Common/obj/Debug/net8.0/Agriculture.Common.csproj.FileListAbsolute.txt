@@ -1,0 +1,15 @@
+/Users/raghavendra/Desktop/Sugarsoft/Backend/Agriculture/Agriculture.Common/bin/Debug/net8.0/Agriculture.Common.deps.json
+/Users/raghavendra/Desktop/Sugarsoft/Backend/Agriculture/Agriculture.Common/bin/Debug/net8.0/Agriculture.Common.dll
+/Users/raghavendra/Desktop/Sugarsoft/Backend/Agriculture/Agriculture.Common/bin/Debug/net8.0/Agriculture.Common.pdb
+/Users/raghavendra/Desktop/Sugarsoft/Backend/Agriculture/Agriculture.Common/bin/Debug/net8.0/Sugarsoft.Shared.Contracts.dll
+/Users/raghavendra/Desktop/Sugarsoft/Backend/Agriculture/Agriculture.Common/bin/Debug/net8.0/Sugarsoft.Shared.Contracts.pdb
+/Users/raghavendra/Desktop/Sugarsoft/Backend/Agriculture/Agriculture.Common/obj/Debug/net8.0/Agriculture.Common.csproj.AssemblyReference.cache
+/Users/raghavendra/Desktop/Sugarsoft/Backend/Agriculture/Agriculture.Common/obj/Debug/net8.0/Agriculture.Common.GeneratedMSBuildEditorConfig.editorconfig
+/Users/raghavendra/Desktop/Sugarsoft/Backend/Agriculture/Agriculture.Common/obj/Debug/net8.0/Agriculture.Common.AssemblyInfoInputs.cache
+/Users/raghavendra/Desktop/Sugarsoft/Backend/Agriculture/Agriculture.Common/obj/Debug/net8.0/Agriculture.Common.AssemblyInfo.cs
+/Users/raghavendra/Desktop/Sugarsoft/Backend/Agriculture/Agriculture.Common/obj/Debug/net8.0/Agriculture.Common.csproj.CoreCompileInputs.cache
+/Users/raghavendra/Desktop/Sugarsoft/Backend/Agriculture/Agriculture.Common/obj/Debug/net8.0/Agricult.EDB70716.Up2Date
+/Users/raghavendra/Desktop/Sugarsoft/Backend/Agriculture/Agriculture.Common/obj/Debug/net8.0/Agriculture.Common.dll
+/Users/raghavendra/Desktop/Sugarsoft/Backend/Agriculture/Agriculture.Common/obj/Debug/net8.0/refint/Agriculture.Common.dll
+/Users/raghavendra/Desktop/Sugarsoft/Backend/Agriculture/Agriculture.Common/obj/Debug/net8.0/Agriculture.Common.pdb
+/Users/raghavendra/Desktop/Sugarsoft/Backend/Agriculture/Agriculture.Common/obj/Debug/net8.0/ref/Agriculture.Common.dll

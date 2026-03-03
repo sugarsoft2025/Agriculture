@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+    <PropertyGroup>
+        <TargetFramework>net8.0</TargetFramework>
+        <ImplicitUsings>enable</ImplicitUsings>
+        <Nullable>enable</Nullable>
+    </PropertyGroup>
+
+    <ItemGroup>
+        <Using Include="Sugarsoft.Shared.Contracts.DTOs" />
+    </ItemGroup>
+
+    <ItemGroup>
+        <ProjectReference Include="..\Agriculture.Common\Agriculture.Common.csproj"/>
+        <ProjectReference Include="..\..\Shared\Sugarsoft.Shared.Contracts\Sugarsoft.Shared.Contracts.csproj" />
+    </ItemGroup>
+
+</Project>

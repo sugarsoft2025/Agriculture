@@ -1,0 +1,99 @@
+[2026-03-03 22:47:37.268 +05:30] [INF] [] Starting Agriculture API
+[2026-03-03 22:47:37.369 +05:30] [INF] [] Configuring database context...
+[2026-03-03 22:47:37.371 +05:30] [INF] [] Database context configured
+[2026-03-03 22:47:37.371 +05:30] [INF] [] Configuring JWT authentication...
+[2026-03-03 22:47:37.372 +05:30] [INF] [] JWT authentication configured successfully
+[2026-03-03 22:47:37.375 +05:30] [INF] [] Building application...
+[2026-03-03 22:47:37.392 +05:30] [FTL] [] Agriculture API terminated unexpectedly
+Microsoft.Extensions.Hosting.HostAbortedException: The host was aborted.
+   at Microsoft.Extensions.Hosting.HostFactoryResolver.HostingListener.ThrowHostAborted()
+   at Microsoft.Extensions.Hosting.HostFactoryResolver.HostingListener.OnNext(KeyValuePair`2 value)
+   at System.Diagnostics.DiagnosticListener.Write(String name, Object value)
+   at Microsoft.Extensions.Hosting.HostBuilder.ResolveHost(IServiceProvider serviceProvider, DiagnosticListener diagnosticListener)
+   at Microsoft.Extensions.Hosting.HostApplicationBuilder.Build()
+   at Microsoft.AspNetCore.Builder.WebApplicationBuilder.Build()
+   at Program.<Main>$(String[] args) in /Users/raghavendra/Desktop/Sugarsoft/Backend/Agriculture/AgricultureApi/Program.cs:line 182
+[2026-03-03 22:47:45.633 +05:30] [INF] [] Starting Agriculture API
+[2026-03-03 22:47:45.715 +05:30] [INF] [] Configuring database context...
+[2026-03-03 22:47:45.716 +05:30] [INF] [] Database context configured
+[2026-03-03 22:47:45.716 +05:30] [INF] [] Configuring JWT authentication...
+[2026-03-03 22:47:45.718 +05:30] [INF] [] JWT authentication configured successfully
+[2026-03-03 22:47:45.719 +05:30] [INF] [] Building application...
+[2026-03-03 22:47:45.736 +05:30] [FTL] [] Agriculture API terminated unexpectedly
+Microsoft.Extensions.Hosting.HostAbortedException: The host was aborted.
+   at Microsoft.Extensions.Hosting.HostFactoryResolver.HostingListener.ThrowHostAborted()
+   at Microsoft.Extensions.Hosting.HostFactoryResolver.HostingListener.OnNext(KeyValuePair`2 value)
+   at System.Diagnostics.DiagnosticListener.Write(String name, Object value)
+   at Microsoft.Extensions.Hosting.HostBuilder.ResolveHost(IServiceProvider serviceProvider, DiagnosticListener diagnosticListener)
+   at Microsoft.Extensions.Hosting.HostApplicationBuilder.Build()
+   at Microsoft.AspNetCore.Builder.WebApplicationBuilder.Build()
+   at Program.<Main>$(String[] args) in /Users/raghavendra/Desktop/Sugarsoft/Backend/Agriculture/AgricultureApi/Program.cs:line 182
+[2026-03-03 22:49:19.869 +05:30] [INF] [] Starting Agriculture API
+[2026-03-03 22:49:19.959 +05:30] [INF] [] Configuring database context...
+[2026-03-03 22:49:19.962 +05:30] [INF] [] Database context configured
+[2026-03-03 22:49:19.962 +05:30] [INF] [] Configuring JWT authentication...
+[2026-03-03 22:49:19.963 +05:30] [INF] [] JWT authentication configured successfully
+[2026-03-03 22:49:19.966 +05:30] [INF] [] Building application...
+[2026-03-03 22:49:19.983 +05:30] [FTL] [] Agriculture API terminated unexpectedly
+Microsoft.Extensions.Hosting.HostAbortedException: The host was aborted.
+   at Microsoft.Extensions.Hosting.HostFactoryResolver.HostingListener.ThrowHostAborted()
+   at Microsoft.Extensions.Hosting.HostFactoryResolver.HostingListener.OnNext(KeyValuePair`2 value)
+   at System.Diagnostics.DiagnosticListener.Write(String name, Object value)
+   at Microsoft.Extensions.Hosting.HostBuilder.ResolveHost(IServiceProvider serviceProvider, DiagnosticListener diagnosticListener)
+   at Microsoft.Extensions.Hosting.HostApplicationBuilder.Build()
+   at Microsoft.AspNetCore.Builder.WebApplicationBuilder.Build()
+   at Program.<Main>$(String[] args) in /Users/raghavendra/Desktop/Sugarsoft/Backend/Agriculture/AgricultureApi/Program.cs:line 182
+[2026-03-03 22:51:22.850 +05:30] [INF] [] Starting Agriculture API
+[2026-03-03 22:51:22.939 +05:30] [INF] [] Configuring database context...
+[2026-03-03 22:51:22.941 +05:30] [INF] [] Database context configured
+[2026-03-03 22:51:22.941 +05:30] [INF] [] Configuring JWT authentication...
+[2026-03-03 22:51:22.942 +05:30] [INF] [] JWT authentication configured successfully
+[2026-03-03 22:51:22.946 +05:30] [INF] [] Building application...
+[2026-03-03 22:51:22.968 +05:30] [INF] [] Application built successfully
+[2026-03-03 22:51:23.002 +05:30] [INF] [] Starting web server on http://localhost:5004
+[2026-03-03 22:56:29.641 +05:30] [INF] [] Web server stopped
+[2026-03-03 22:56:29.642 +05:30] [INF] [] Agriculture API stopped successfully
+[2026-03-03 22:56:34.742 +05:30] [INF] [] Starting Agriculture API
+[2026-03-03 22:56:34.836 +05:30] [INF] [] Configuring database context...
+[2026-03-03 22:56:34.837 +05:30] [INF] [] Database context configured
+[2026-03-03 22:56:34.837 +05:30] [INF] [] Configuring JWT authentication...
+[2026-03-03 22:56:34.838 +05:30] [INF] [] JWT authentication configured successfully
+[2026-03-03 22:56:34.840 +05:30] [INF] [] Building application...
+[2026-03-03 22:56:34.860 +05:30] [INF] [] Application built successfully
+[2026-03-03 22:56:34.894 +05:30] [INF] [] Starting web server on http://localhost:5004
+[2026-03-03 22:56:52.531 +05:30] [INF] [] Web server stopped
+[2026-03-03 22:56:52.531 +05:30] [INF] [] Agriculture API stopped successfully
+[2026-03-03 22:57:31.735 +05:30] [INF] [] Starting Agriculture API
+[2026-03-03 22:57:31.981 +05:30] [INF] [] Configuring database context...
+[2026-03-03 22:57:31.982 +05:30] [INF] [] Database context configured
+[2026-03-03 22:57:31.982 +05:30] [INF] [] Configuring JWT authentication...
+[2026-03-03 22:57:31.995 +05:30] [INF] [] JWT authentication configured successfully
+[2026-03-03 22:57:32.006 +05:30] [INF] [] Building application...
+[2026-03-03 22:57:32.037 +05:30] [INF] [] Application built successfully
+[2026-03-03 22:57:32.123 +05:30] [INF] [] Starting web server on http://localhost:5004
+[2026-03-03 23:07:47.936 +05:30] [INF] [] Starting Agriculture API
+[2026-03-03 23:07:48.027 +05:30] [INF] [] Configuring database context...
+[2026-03-03 23:07:48.028 +05:30] [INF] [] Database context configured
+[2026-03-03 23:07:48.028 +05:30] [INF] [] Configuring JWT authentication...
+[2026-03-03 23:07:48.029 +05:30] [INF] [] JWT authentication configured successfully
+[2026-03-03 23:07:48.032 +05:30] [INF] [] Building application...
+[2026-03-03 23:07:48.052 +05:30] [INF] [] Application built successfully
+[2026-03-03 23:07:48.086 +05:30] [INF] [] Starting web server on http://localhost:5004
+[2026-03-03 23:12:44.810 +05:30] [INF] [] Web server stopped
+[2026-03-03 23:12:44.811 +05:30] [INF] [] Agriculture API stopped successfully
+[2026-03-03 23:13:22.273 +05:30] [INF] [] Starting Agriculture API
+[2026-03-03 23:13:22.474 +05:30] [INF] [] Configuring database context...
+[2026-03-03 23:13:22.478 +05:30] [INF] [] Database context configured
+[2026-03-03 23:13:22.478 +05:30] [INF] [] Configuring JWT authentication...
+[2026-03-03 23:13:22.480 +05:30] [INF] [] JWT authentication configured successfully
+[2026-03-03 23:13:22.485 +05:30] [INF] [] Building application...
+[2026-03-03 23:13:22.508 +05:30] [INF] [] Application built successfully
+[2026-03-03 23:13:22.550 +05:30] [INF] [] Starting web server on http://localhost:5004
+[2026-03-03 23:22:57.570 +05:30] [INF] [] Starting Agriculture API
+[2026-03-03 23:22:57.663 +05:30] [INF] [] Configuring database context...
+[2026-03-03 23:22:57.664 +05:30] [INF] [] Database context configured
+[2026-03-03 23:22:57.664 +05:30] [INF] [] Configuring JWT authentication...
+[2026-03-03 23:22:57.665 +05:30] [INF] [] JWT authentication configured successfully
+[2026-03-03 23:22:57.667 +05:30] [INF] [] Building application...
+[2026-03-03 23:22:57.687 +05:30] [INF] [] Application built successfully
+[2026-03-03 23:22:57.725 +05:30] [INF] [] Starting web server on http://localhost:5004

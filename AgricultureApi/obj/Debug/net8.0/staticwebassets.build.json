@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "kZj6xCfieEUF4igwdwXDst1z6k8GFAn6p+dzS44QtdE=",
+  "Source": "AgricultureApi",
+  "BasePath": "_content/AgricultureApi",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}

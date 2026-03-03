@@ -1,0 +1,56 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "Agriculture.Dtos/1.0.0": {
+        "dependencies": {
+          "Agriculture.Common": "1.0.0",
+          "Sugarsoft.Shared.Contracts": "1.0.0"
+        },
+        "runtime": {
+          "Agriculture.Dtos.dll": {}
+        }
+      },
+      "Agriculture.Common/1.0.0": {
+        "dependencies": {
+          "Sugarsoft.Shared.Contracts": "1.0.0"
+        },
+        "runtime": {
+          "Agriculture.Common.dll": {
+            "assemblyVersion": "1.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "Sugarsoft.Shared.Contracts/1.0.0": {
+        "runtime": {
+          "Sugarsoft.Shared.Contracts.dll": {
+            "assemblyVersion": "1.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Agriculture.Dtos/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Agriculture.Common/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Sugarsoft.Shared.Contracts/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

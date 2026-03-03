@@ -1,0 +1,17 @@
+/Users/raghavendra/Desktop/Sugarsoft/Backend/Agriculture/Agriculture.Dtos/bin/Debug/net8.0/Agriculture.Dtos.deps.json
+/Users/raghavendra/Desktop/Sugarsoft/Backend/Agriculture/Agriculture.Dtos/bin/Debug/net8.0/Agriculture.Dtos.dll
+/Users/raghavendra/Desktop/Sugarsoft/Backend/Agriculture/Agriculture.Dtos/bin/Debug/net8.0/Agriculture.Dtos.pdb
+/Users/raghavendra/Desktop/Sugarsoft/Backend/Agriculture/Agriculture.Dtos/bin/Debug/net8.0/Agriculture.Common.dll
+/Users/raghavendra/Desktop/Sugarsoft/Backend/Agriculture/Agriculture.Dtos/bin/Debug/net8.0/Sugarsoft.Shared.Contracts.dll
+/Users/raghavendra/Desktop/Sugarsoft/Backend/Agriculture/Agriculture.Dtos/bin/Debug/net8.0/Agriculture.Common.pdb
+/Users/raghavendra/Desktop/Sugarsoft/Backend/Agriculture/Agriculture.Dtos/bin/Debug/net8.0/Sugarsoft.Shared.Contracts.pdb
+/Users/raghavendra/Desktop/Sugarsoft/Backend/Agriculture/Agriculture.Dtos/obj/Debug/net8.0/Agriculture.Dtos.csproj.AssemblyReference.cache
+/Users/raghavendra/Desktop/Sugarsoft/Backend/Agriculture/Agriculture.Dtos/obj/Debug/net8.0/Agriculture.Dtos.GeneratedMSBuildEditorConfig.editorconfig
+/Users/raghavendra/Desktop/Sugarsoft/Backend/Agriculture/Agriculture.Dtos/obj/Debug/net8.0/Agriculture.Dtos.AssemblyInfoInputs.cache
+/Users/raghavendra/Desktop/Sugarsoft/Backend/Agriculture/Agriculture.Dtos/obj/Debug/net8.0/Agriculture.Dtos.AssemblyInfo.cs
+/Users/raghavendra/Desktop/Sugarsoft/Backend/Agriculture/Agriculture.Dtos/obj/Debug/net8.0/Agriculture.Dtos.csproj.CoreCompileInputs.cache
+/Users/raghavendra/Desktop/Sugarsoft/Backend/Agriculture/Agriculture.Dtos/obj/Debug/net8.0/Agricult.46C88BA9.Up2Date
+/Users/raghavendra/Desktop/Sugarsoft/Backend/Agriculture/Agriculture.Dtos/obj/Debug/net8.0/Agriculture.Dtos.dll
+/Users/raghavendra/Desktop/Sugarsoft/Backend/Agriculture/Agriculture.Dtos/obj/Debug/net8.0/refint/Agriculture.Dtos.dll
+/Users/raghavendra/Desktop/Sugarsoft/Backend/Agriculture/Agriculture.Dtos/obj/Debug/net8.0/Agriculture.Dtos.pdb
+/Users/raghavendra/Desktop/Sugarsoft/Backend/Agriculture/Agriculture.Dtos/obj/Debug/net8.0/ref/Agriculture.Dtos.dll

@@ -1,0 +1,886 @@
+{
+  "format": 1,
+  "restore": {
+    "/Users/raghavendra/Desktop/Sugarsoft/Backend/Agriculture/AgricultureApi/AgricultureApi.csproj": {}
+  },
+  "projects": {
+    "/Users/raghavendra/Desktop/Sugarsoft/Backend/Agriculture/Agriculture.Common/Agriculture.Common.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/raghavendra/Desktop/Sugarsoft/Backend/Agriculture/Agriculture.Common/Agriculture.Common.csproj",
+        "projectName": "Agriculture.Common",
+        "projectPath": "/Users/raghavendra/Desktop/Sugarsoft/Backend/Agriculture/Agriculture.Common/Agriculture.Common.csproj",
+        "packagesPath": "/Users/raghavendra/RiderProjects",
+        "outputPath": "/Users/raghavendra/Desktop/Sugarsoft/Backend/Agriculture/Agriculture.Common/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/raghavendra/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "/usr/local/share/dotnet/library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "/Users/raghavendra/Desktop/Sugarsoft/Backend/Shared/Sugarsoft.Shared.Contracts/Sugarsoft.Shared.Contracts.csproj": {
+                "projectPath": "/Users/raghavendra/Desktop/Sugarsoft/Backend/Shared/Sugarsoft.Shared.Contracts/Sugarsoft.Shared.Contracts.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.100"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "downloadDependencies": [
+            {
+              "name": "Microsoft.AspNetCore.App.Ref",
+              "version": "[8.0.11, 8.0.11]"
+            },
+            {
+              "name": "Microsoft.NETCore.App.Ref",
+              "version": "[8.0.11, 8.0.11]"
+            }
+          ],
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/9.0.101/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/Users/raghavendra/Desktop/Sugarsoft/Backend/Agriculture/Agriculture.Dtos/Agriculture.Dtos.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/raghavendra/Desktop/Sugarsoft/Backend/Agriculture/Agriculture.Dtos/Agriculture.Dtos.csproj",
+        "projectName": "Agriculture.Dtos",
+        "projectPath": "/Users/raghavendra/Desktop/Sugarsoft/Backend/Agriculture/Agriculture.Dtos/Agriculture.Dtos.csproj",
+        "packagesPath": "/Users/raghavendra/RiderProjects",
+        "outputPath": "/Users/raghavendra/Desktop/Sugarsoft/Backend/Agriculture/Agriculture.Dtos/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/raghavendra/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "/usr/local/share/dotnet/library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "/Users/raghavendra/Desktop/Sugarsoft/Backend/Agriculture/Agriculture.Common/Agriculture.Common.csproj": {
+                "projectPath": "/Users/raghavendra/Desktop/Sugarsoft/Backend/Agriculture/Agriculture.Common/Agriculture.Common.csproj"
+              },
+              "/Users/raghavendra/Desktop/Sugarsoft/Backend/Shared/Sugarsoft.Shared.Contracts/Sugarsoft.Shared.Contracts.csproj": {
+                "projectPath": "/Users/raghavendra/Desktop/Sugarsoft/Backend/Shared/Sugarsoft.Shared.Contracts/Sugarsoft.Shared.Contracts.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.100"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "downloadDependencies": [
+            {
+              "name": "Microsoft.AspNetCore.App.Ref",
+              "version": "[8.0.11, 8.0.11]"
+            },
+            {
+              "name": "Microsoft.NETCore.App.Ref",
+              "version": "[8.0.11, 8.0.11]"
+            }
+          ],
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/9.0.101/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/Users/raghavendra/Desktop/Sugarsoft/Backend/Agriculture/Agriculture.Repositories/Agriculture.Repositories.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/raghavendra/Desktop/Sugarsoft/Backend/Agriculture/Agriculture.Repositories/Agriculture.Repositories.csproj",
+        "projectName": "Agriculture.Repositories",
+        "projectPath": "/Users/raghavendra/Desktop/Sugarsoft/Backend/Agriculture/Agriculture.Repositories/Agriculture.Repositories.csproj",
+        "packagesPath": "/Users/raghavendra/RiderProjects",
+        "outputPath": "/Users/raghavendra/Desktop/Sugarsoft/Backend/Agriculture/Agriculture.Repositories/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/raghavendra/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "/usr/local/share/dotnet/library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "/Users/raghavendra/Desktop/Sugarsoft/Backend/Agriculture/Agriculture.Common/Agriculture.Common.csproj": {
+                "projectPath": "/Users/raghavendra/Desktop/Sugarsoft/Backend/Agriculture/Agriculture.Common/Agriculture.Common.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.100"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Microsoft.EntityFrameworkCore": {
+              "target": "Package",
+              "version": "[8.0.11, )"
+            },
+            "Microsoft.EntityFrameworkCore.SqlServer": {
+              "target": "Package",
+              "version": "[8.0.11, )"
+            },
+            "Microsoft.EntityFrameworkCore.Tools": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[8.0.11, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "downloadDependencies": [
+            {
+              "name": "Microsoft.AspNetCore.App.Ref",
+              "version": "[8.0.11, 8.0.11]"
+            },
+            {
+              "name": "Microsoft.NETCore.App.Ref",
+              "version": "[8.0.11, 8.0.11]"
+            }
+          ],
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/9.0.101/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/Users/raghavendra/Desktop/Sugarsoft/Backend/Agriculture/Agriculture.Services/Agriculture.Services.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/raghavendra/Desktop/Sugarsoft/Backend/Agriculture/Agriculture.Services/Agriculture.Services.csproj",
+        "projectName": "Agriculture.Services",
+        "projectPath": "/Users/raghavendra/Desktop/Sugarsoft/Backend/Agriculture/Agriculture.Services/Agriculture.Services.csproj",
+        "packagesPath": "/Users/raghavendra/RiderProjects",
+        "outputPath": "/Users/raghavendra/Desktop/Sugarsoft/Backend/Agriculture/Agriculture.Services/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/raghavendra/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "/usr/local/share/dotnet/library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "/Users/raghavendra/Desktop/Sugarsoft/Backend/Agriculture/Agriculture.Dtos/Agriculture.Dtos.csproj": {
+                "projectPath": "/Users/raghavendra/Desktop/Sugarsoft/Backend/Agriculture/Agriculture.Dtos/Agriculture.Dtos.csproj"
+              },
+              "/Users/raghavendra/Desktop/Sugarsoft/Backend/Agriculture/Agriculture.Repositories/Agriculture.Repositories.csproj": {
+                "projectPath": "/Users/raghavendra/Desktop/Sugarsoft/Backend/Agriculture/Agriculture.Repositories/Agriculture.Repositories.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.100"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "AutoMapper": {
+              "target": "Package",
+              "version": "[12.0.1, )"
+            },
+            "Microsoft.Extensions.Configuration.Abstractions": {
+              "target": "Package",
+              "version": "[8.0.0, )"
+            },
+            "Microsoft.Extensions.Http": {
+              "target": "Package",
+              "version": "[8.0.0, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "downloadDependencies": [
+            {
+              "name": "Microsoft.AspNetCore.App.Ref",
+              "version": "[8.0.11, 8.0.11]"
+            },
+            {
+              "name": "Microsoft.NETCore.App.Ref",
+              "version": "[8.0.11, 8.0.11]"
+            }
+          ],
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/9.0.101/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/Users/raghavendra/Desktop/Sugarsoft/Backend/Agriculture/AgricultureApi/AgricultureApi.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/raghavendra/Desktop/Sugarsoft/Backend/Agriculture/AgricultureApi/AgricultureApi.csproj",
+        "projectName": "AgricultureApi",
+        "projectPath": "/Users/raghavendra/Desktop/Sugarsoft/Backend/Agriculture/AgricultureApi/AgricultureApi.csproj",
+        "packagesPath": "/Users/raghavendra/RiderProjects",
+        "outputPath": "/Users/raghavendra/Desktop/Sugarsoft/Backend/Agriculture/AgricultureApi/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/raghavendra/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "/usr/local/share/dotnet/library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "/Users/raghavendra/Desktop/Sugarsoft/Backend/Agriculture/Agriculture.Common/Agriculture.Common.csproj": {
+                "projectPath": "/Users/raghavendra/Desktop/Sugarsoft/Backend/Agriculture/Agriculture.Common/Agriculture.Common.csproj"
+              },
+              "/Users/raghavendra/Desktop/Sugarsoft/Backend/Agriculture/Agriculture.Dtos/Agriculture.Dtos.csproj": {
+                "projectPath": "/Users/raghavendra/Desktop/Sugarsoft/Backend/Agriculture/Agriculture.Dtos/Agriculture.Dtos.csproj"
+              },
+              "/Users/raghavendra/Desktop/Sugarsoft/Backend/Agriculture/Agriculture.Repositories/Agriculture.Repositories.csproj": {
+                "projectPath": "/Users/raghavendra/Desktop/Sugarsoft/Backend/Agriculture/Agriculture.Repositories/Agriculture.Repositories.csproj"
+              },
+              "/Users/raghavendra/Desktop/Sugarsoft/Backend/Agriculture/Agriculture.Services/Agriculture.Services.csproj": {
+                "projectPath": "/Users/raghavendra/Desktop/Sugarsoft/Backend/Agriculture/Agriculture.Services/Agriculture.Services.csproj"
+              },
+              "/Users/raghavendra/Desktop/Sugarsoft/Backend/AuthService/AuthService.Common/AuthService.Common.csproj": {
+                "projectPath": "/Users/raghavendra/Desktop/Sugarsoft/Backend/AuthService/AuthService.Common/AuthService.Common.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.100"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Asp.Versioning.Mvc": {
+              "target": "Package",
+              "version": "[8.1.0, )"
+            },
+            "Asp.Versioning.Mvc.ApiExplorer": {
+              "target": "Package",
+              "version": "[8.1.0, )"
+            },
+            "AutoMapper.Extensions.Microsoft.DependencyInjection": {
+              "target": "Package",
+              "version": "[12.0.1, )"
+            },
+            "Microsoft.AspNetCore.Authentication.JwtBearer": {
+              "target": "Package",
+              "version": "[8.0.11, )"
+            },
+            "Microsoft.AspNetCore.OpenApi": {
+              "target": "Package",
+              "version": "[8.0.11, )"
+            },
+            "Microsoft.EntityFrameworkCore.Design": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[8.0.11, )"
+            },
+            "Serilog.AspNetCore": {
+              "target": "Package",
+              "version": "[8.0.3, )"
+            },
+            "Serilog.Sinks.Console": {
+              "target": "Package",
+              "version": "[6.0.0, )"
+            },
+            "Serilog.Sinks.File": {
+              "target": "Package",
+              "version": "[6.0.0, )"
+            },
+            "Swashbuckle.AspNetCore": {
+              "target": "Package",
+              "version": "[6.9.0, )"
+            },
+            "Swashbuckle.AspNetCore.Annotations": {
+              "target": "Package",
+              "version": "[6.9.0, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "downloadDependencies": [
+            {
+              "name": "Microsoft.AspNetCore.App.Ref",
+              "version": "[8.0.11, 8.0.11]"
+            },
+            {
+              "name": "Microsoft.NETCore.App.Host.osx-arm64",
+              "version": "[8.0.11, 8.0.11]"
+            },
+            {
+              "name": "Microsoft.NETCore.App.Ref",
+              "version": "[8.0.11, 8.0.11]"
+            }
+          ],
+          "frameworkReferences": {
+            "Microsoft.AspNetCore.App": {
+              "privateAssets": "none"
+            },
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/9.0.101/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/Users/raghavendra/Desktop/Sugarsoft/Backend/AuthService/AuthService.Common/AuthService.Common.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/raghavendra/Desktop/Sugarsoft/Backend/AuthService/AuthService.Common/AuthService.Common.csproj",
+        "projectName": "AuthService.Common",
+        "projectPath": "/Users/raghavendra/Desktop/Sugarsoft/Backend/AuthService/AuthService.Common/AuthService.Common.csproj",
+        "packagesPath": "/Users/raghavendra/RiderProjects",
+        "outputPath": "/Users/raghavendra/Desktop/Sugarsoft/Backend/AuthService/AuthService.Common/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/raghavendra/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "/usr/local/share/dotnet/library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "/Users/raghavendra/Desktop/Sugarsoft/Backend/AuthService/AuthService.Services/AuthService.Services.csproj": {
+                "projectPath": "/Users/raghavendra/Desktop/Sugarsoft/Backend/AuthService/AuthService.Services/AuthService.Services.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.100"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Microsoft.AspNetCore.Authorization": {
+              "target": "Package",
+              "version": "[8.0.11, )"
+            },
+            "Microsoft.AspNetCore.Http.Abstractions": {
+              "target": "Package",
+              "version": "[2.2.0, )"
+            },
+            "Microsoft.Extensions.DependencyInjection.Abstractions": {
+              "target": "Package",
+              "version": "[8.0.2, )"
+            },
+            "Microsoft.Extensions.Options": {
+              "target": "Package",
+              "version": "[8.0.2, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "downloadDependencies": [
+            {
+              "name": "Microsoft.AspNetCore.App.Ref",
+              "version": "[8.0.11, 8.0.11]"
+            },
+            {
+              "name": "Microsoft.NETCore.App.Ref",
+              "version": "[8.0.11, 8.0.11]"
+            }
+          ],
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/9.0.101/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/Users/raghavendra/Desktop/Sugarsoft/Backend/AuthService/AuthService.Dtos/AuthService.Dtos.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/raghavendra/Desktop/Sugarsoft/Backend/AuthService/AuthService.Dtos/AuthService.Dtos.csproj",
+        "projectName": "AuthService.Dtos",
+        "projectPath": "/Users/raghavendra/Desktop/Sugarsoft/Backend/AuthService/AuthService.Dtos/AuthService.Dtos.csproj",
+        "packagesPath": "/Users/raghavendra/RiderProjects",
+        "outputPath": "/Users/raghavendra/Desktop/Sugarsoft/Backend/AuthService/AuthService.Dtos/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/raghavendra/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "/usr/local/share/dotnet/library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.100"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "downloadDependencies": [
+            {
+              "name": "Microsoft.AspNetCore.App.Ref",
+              "version": "[8.0.11, 8.0.11]"
+            },
+            {
+              "name": "Microsoft.NETCore.App.Ref",
+              "version": "[8.0.11, 8.0.11]"
+            }
+          ],
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/9.0.101/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/Users/raghavendra/Desktop/Sugarsoft/Backend/AuthService/AuthService.Repositories/AuthService.Repositories.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/raghavendra/Desktop/Sugarsoft/Backend/AuthService/AuthService.Repositories/AuthService.Repositories.csproj",
+        "projectName": "AuthService.Repositories",
+        "projectPath": "/Users/raghavendra/Desktop/Sugarsoft/Backend/AuthService/AuthService.Repositories/AuthService.Repositories.csproj",
+        "packagesPath": "/Users/raghavendra/RiderProjects",
+        "outputPath": "/Users/raghavendra/Desktop/Sugarsoft/Backend/AuthService/AuthService.Repositories/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/raghavendra/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "/usr/local/share/dotnet/library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.100"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Microsoft.EntityFrameworkCore.SqlServer": {
+              "target": "Package",
+              "version": "[8.0.11, )"
+            },
+            "Microsoft.EntityFrameworkCore.Tools": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[8.0.11, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "downloadDependencies": [
+            {
+              "name": "Microsoft.AspNetCore.App.Ref",
+              "version": "[8.0.11, 8.0.11]"
+            },
+            {
+              "name": "Microsoft.NETCore.App.Ref",
+              "version": "[8.0.11, 8.0.11]"
+            }
+          ],
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/9.0.101/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/Users/raghavendra/Desktop/Sugarsoft/Backend/AuthService/AuthService.Services/AuthService.Services.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/raghavendra/Desktop/Sugarsoft/Backend/AuthService/AuthService.Services/AuthService.Services.csproj",
+        "projectName": "AuthService.Services",
+        "projectPath": "/Users/raghavendra/Desktop/Sugarsoft/Backend/AuthService/AuthService.Services/AuthService.Services.csproj",
+        "packagesPath": "/Users/raghavendra/RiderProjects",
+        "outputPath": "/Users/raghavendra/Desktop/Sugarsoft/Backend/AuthService/AuthService.Services/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/raghavendra/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "/usr/local/share/dotnet/library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "/Users/raghavendra/Desktop/Sugarsoft/Backend/AuthService/AuthService.Dtos/AuthService.Dtos.csproj": {
+                "projectPath": "/Users/raghavendra/Desktop/Sugarsoft/Backend/AuthService/AuthService.Dtos/AuthService.Dtos.csproj"
+              },
+              "/Users/raghavendra/Desktop/Sugarsoft/Backend/AuthService/AuthService.Repositories/AuthService.Repositories.csproj": {
+                "projectPath": "/Users/raghavendra/Desktop/Sugarsoft/Backend/AuthService/AuthService.Repositories/AuthService.Repositories.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.100"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "BCrypt.Net-Next": {
+              "target": "Package",
+              "version": "[4.0.3, )"
+            },
+            "Microsoft.EntityFrameworkCore": {
+              "target": "Package",
+              "version": "[8.0.11, )"
+            },
+            "System.IdentityModel.Tokens.Jwt": {
+              "target": "Package",
+              "version": "[8.0.2, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "downloadDependencies": [
+            {
+              "name": "Microsoft.AspNetCore.App.Ref",
+              "version": "[8.0.11, 8.0.11]"
+            },
+            {
+              "name": "Microsoft.NETCore.App.Ref",
+              "version": "[8.0.11, 8.0.11]"
+            }
+          ],
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/9.0.101/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/Users/raghavendra/Desktop/Sugarsoft/Backend/Shared/Sugarsoft.Shared.Contracts/Sugarsoft.Shared.Contracts.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/raghavendra/Desktop/Sugarsoft/Backend/Shared/Sugarsoft.Shared.Contracts/Sugarsoft.Shared.Contracts.csproj",
+        "projectName": "Sugarsoft.Shared.Contracts",
+        "projectPath": "/Users/raghavendra/Desktop/Sugarsoft/Backend/Shared/Sugarsoft.Shared.Contracts/Sugarsoft.Shared.Contracts.csproj",
+        "packagesPath": "/Users/raghavendra/RiderProjects",
+        "outputPath": "/Users/raghavendra/Desktop/Sugarsoft/Backend/Shared/Sugarsoft.Shared.Contracts/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/raghavendra/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "/usr/local/share/dotnet/library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.100"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "downloadDependencies": [
+            {
+              "name": "Microsoft.AspNetCore.App.Ref",
+              "version": "[8.0.11, 8.0.11]"
+            },
+            {
+              "name": "Microsoft.NETCore.App.Ref",
+              "version": "[8.0.11, 8.0.11]"
+            }
+          ],
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/9.0.101/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}

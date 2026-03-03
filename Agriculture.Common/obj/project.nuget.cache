@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "guOIV2cxeEc=",
+  "success": true,
+  "projectFilePath": "/Users/raghavendra/Desktop/Sugarsoft/Backend/Agriculture/Agriculture.Common/Agriculture.Common.csproj",
+  "expectedPackageFiles": [
+    "/Users/raghavendra/RiderProjects/microsoft.netcore.app.ref/8.0.11/microsoft.netcore.app.ref.8.0.11.nupkg.sha512",
+    "/Users/raghavendra/RiderProjects/microsoft.aspnetcore.app.ref/8.0.11/microsoft.aspnetcore.app.ref.8.0.11.nupkg.sha512"
+  ],
+  "logs": []
+}
